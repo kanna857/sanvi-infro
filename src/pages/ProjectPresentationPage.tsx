@@ -21,6 +21,7 @@ import { SEO } from '../components/common/SEO'
 import { EnquiryForm } from '../components/enquiry/EnquiryForm'
 import { RealProjectsGallerySection } from '../components/gallery/RealProjectsGallerySection'
 import { BRAND_INFO, buildWhatsAppUrl } from '../data/brand'
+import { assetUrl } from '../lib/assets'
 import {
   getMasterplanProjectBySlug,
   MASTERPLAN_PROJECTS,
@@ -49,7 +50,7 @@ export function ProjectPresentationPage() {
             action: '2d' as const,
           },
           {
-            src: '/images/aerial-land-twilight.jpg',
+            src: assetUrl('/images/aerial-land-twilight.jpg'),
             title: 'Aerial Plotted Land Perspective',
             caption: 'Open interactive 3D masterplan for plot-by-plot view',
             action: '3d' as const,
@@ -63,7 +64,7 @@ export function ProjectPresentationPage() {
             action: '2d' as const,
           },
           {
-            src: '/images/aerial-land-twilight.jpg',
+            src: assetUrl('/images/aerial-land-twilight.jpg'),
             title: 'Aerial Land Masterplan Perspective',
             caption: 'Open interactive 3D masterplan for plot-by-plot view',
             action: '3d' as const,
@@ -86,7 +87,7 @@ export function ProjectPresentationPage() {
           className="absolute inset-0"
         >
           <img
-            src="/images/aerial-land-twilight.jpg"
+            src={assetUrl('/images/aerial-land-twilight.jpg')}
             alt={`${project.name} aerial perspective`}
             className="h-full w-full object-cover object-center"
           />

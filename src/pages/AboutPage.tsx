@@ -10,6 +10,7 @@ import {
   REGULATORY_STANDARDS,
   WHY_CHOOSE_PILLARS,
 } from '../data/brand'
+import { assetUrl } from '../lib/assets'
 
 export function AboutPage() {
   return (
@@ -95,7 +96,7 @@ export function AboutPage() {
             >
               <div className="overflow-hidden rounded-sm border border-[#C8A97E]/30 bg-[#0B0B0C] shadow-xl">
                 <img
-                  src="/images/aerial-land-twilight.jpg"
+                  src={assetUrl('/images/aerial-land-twilight.jpg')}
                   alt="Aerial golden-hour perspective of SANVI INFRA PROJECTS land development"
                   className="aspect-[16/11] w-full object-cover"
                 />

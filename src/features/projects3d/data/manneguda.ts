@@ -1,4 +1,5 @@
 import type { MasterplanPlotMetadata, MasterplanProject } from '../types'
+import { assetUrl } from '../../../lib/assets'
 import {
   MANNEGUDA_BOUNDARIES,
   MANNEGUDA_PLOT_POLYGONS,
@@ -653,8 +654,8 @@ export const mannegudaProject: MasterplanProject = {
     { label: 'Total Area', value: '27,054 Sq. Yds.' },
     { label: 'Total Parcels', value: '62 Plots' },
   ],
-  originalPlanUrl: '/layouts/manneguda-2d.pdf',
-  originalPlanPreviewUrl: '/layouts/manneguda-2d.png',
+  originalPlanUrl: assetUrl('/layouts/manneguda-2d.pdf'),
+  originalPlanPreviewUrl: assetUrl('/layouts/manneguda-2d.png'),
   originalPlanType: 'pdf',
   defaultCameraPosition: [32, 48, 50],
   topCameraPosition: [0, 82, 0.01],

@@ -1,6 +1,7 @@
 import { createClient, type Session, type SupabaseClient } from '@supabase/supabase-js'
 import { ORIGINAL_PROPERTIES } from '../data/properties'
 import { PROJECT_APPROVAL_DOCUMENTS } from '../data/projectDocuments'
+import { assetUrl } from './assets'
 import type {
   MasterplanPlotMetadata,
   PlotAvailabilityStatus,
@@ -68,7 +69,7 @@ function mapPropertyRow(row: SupabasePropertyRow): Property {
         ? row.images
         : [
             {
-              url: '/images/aerial-land-twilight.jpg',
+              url: assetUrl('/images/aerial-land-twilight.jpg'),
               alt: row.name,
               caption: row.name,
             },

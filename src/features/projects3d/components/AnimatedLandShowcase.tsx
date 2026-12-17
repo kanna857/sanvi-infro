@@ -15,6 +15,7 @@ import {
 import { lazy, Suspense, useEffect, useRef, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { buildWhatsAppUrl } from '../../../data/brand'
+import { assetUrl } from '../../../lib/assets'
 import { MASTERPLAN_PROJECTS } from '../data'
 import { CinematicIntroOverlay } from '../panels/CinematicIntroOverlay'
 import type {
@@ -250,7 +251,7 @@ export function AnimatedLandShowcase({
         ) : (
           <div className="relative flex h-full items-center justify-center overflow-hidden bg-[#0B0B0C]">
             <motion.img
-              src="/images/aerial-land-twilight.jpg"
+              src={assetUrl('/images/aerial-land-twilight.jpg')}
               alt={`${project.name} aerial land preview`}
               initial={{ scale: 1.08 }}
               animate={{ scale: 1 }}

@@ -1,4 +1,5 @@
 import type { Property, PropertyCategory } from '../types/property'
+import { assetUrl } from '../lib/assets'
 
 export const PROPERTY_CATEGORIES: readonly PropertyCategory[] = [
   'Residential Plots',
@@ -46,12 +47,12 @@ export const ORIGINAL_PROPERTIES: Property[] = [
     ],
     images: [
       {
-        url: '/layouts/bypass-kalvakuthi-2d.jpg',
+        url: assetUrl('/layouts/bypass-kalvakuthi-2d.jpg'),
         alt: 'Bypass Kalvakuthi original DTCP layout masterplan',
         caption: 'Original DTCP Layout Reference — Sy. No. 473/P, 475/P, 476/P',
       },
       {
-        url: '/images/aerial-land-twilight.jpg',
+        url: assetUrl('/images/aerial-land-twilight.jpg'),
         alt: 'Aerial perspective of Bypass Kalvakuthi plotted development',
         caption: 'Illustrative Aerial Perspective — Residential Plotted Enclave',
       },
@@ -88,12 +89,12 @@ export const ORIGINAL_PROPERTIES: Property[] = [
     ],
     images: [
       {
-        url: '/layouts/manneguda-2d.png',
+        url: assetUrl('/layouts/manneguda-2d.png'),
         alt: 'Manneguda Sy. No. 498 & 499 2GTS CAD Layout Plan',
         caption: 'Original 2D CAD Layout — Sy. No. 498 & 499 (Manneguda)',
       },
       {
-        url: '/images/aerial-land-twilight.jpg',
+        url: assetUrl('/images/aerial-land-twilight.jpg'),
         alt: 'Aerial perspective of Manneguda plotted land development',
         caption: 'Illustrative Aerial Perspective — Manneguda Layout',
       },

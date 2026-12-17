@@ -1,4 +1,5 @@
 import type { MasterplanPlotMetadata, MasterplanProject } from '../types'
+import { assetUrl } from '../../../lib/assets'
 import {
   BYPASS_KALVAKUTHI_BOUNDARIES,
   BYPASS_KALVAKUTHI_PLOT_POLYGONS,
@@ -181,8 +182,8 @@ export const bypassKalvakuthiProject: MasterplanProject = {
     { label: 'Roads (35.00%)', value: '13,256.00 Sq. Yds.' },
     { label: 'Park (10.00%)', value: '3,876.00 Sq. Yds.' },
   ],
-  originalPlanUrl: '/layouts/bypass-kalvakuthi-2d.jpg',
-  originalPlanPreviewUrl: '/layouts/bypass-kalvakuthi-2d.jpg',
+  originalPlanUrl: assetUrl('/layouts/bypass-kalvakuthi-2d.jpg'),
+  originalPlanPreviewUrl: assetUrl('/layouts/bypass-kalvakuthi-2d.jpg'),
   originalPlanType: 'image',
   defaultCameraPosition: [36, 48, 56],
   topCameraPosition: [0, 88, 12],

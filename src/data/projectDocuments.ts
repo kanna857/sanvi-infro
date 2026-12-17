@@ -1,4 +1,5 @@
 import type { ProjectApprovalDocument } from '../features/projects3d/types'
+import { assetUrl } from '../lib/assets'
 
 /**
  * Project-Specific Regulatory & Layout Document Records
@@ -18,7 +19,7 @@ export const PROJECT_APPROVAL_DOCUMENTS: Record<
       docType: 'Layout Drawing',
       title: 'Draft Technical Layout Pattern (DTCP Stamped Plan)',
       referenceNumber: 'DTLP No. 106/2022 & 109/2022/DTCPO/NGKL',
-      fileUrl: '/layouts/bypass-kalvakuthi-2d.jpg',
+      fileUrl: assetUrl('/layouts/bypass-kalvakuthi-2d.jpg'),
       mimeType: 'image/jpeg',
       verified: true,
       notes:
@@ -53,7 +54,7 @@ export const PROJECT_APPROVAL_DOCUMENTS: Record<
       docType: 'Layout Drawing',
       title: 'Manneguda 2GTS Layout CAD Plan (Original PDF)',
       referenceNumber: 'Sy. No. 498 & 499 · 24-12-2024',
-      fileUrl: '/layouts/manneguda-2d.pdf',
+      fileUrl: assetUrl('/layouts/manneguda-2d.pdf'),
       mimeType: 'application/pdf',
       verified: true,
       notes:

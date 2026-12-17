@@ -2,6 +2,7 @@ import { AnimatePresence, motion } from 'framer-motion'
 import { ArrowRight, Play, Volume2, VolumeX } from 'lucide-react'
 import { useCallback, useEffect, useRef, useState } from 'react'
 import { BRAND_INFO } from '../../data/brand'
+import { assetUrl } from '../../lib/assets'
 
 interface SiteIntroVideoProps {
   onComplete: () => void
@@ -97,8 +98,8 @@ export function SiteIntroVideo({ onComplete, visible }: SiteIntroVideoProps) {
           <div className="relative flex h-full w-full items-center justify-center px-0 md:px-10 md:py-16">
             <video
               ref={videoRef}
-              src="/videos/intro.mp4"
-              poster="/images/aerial-land-twilight.jpg"
+              src={assetUrl('/videos/intro.mp4')}
+              poster={assetUrl('/images/aerial-land-twilight.jpg')}
               autoPlay
               muted={isMuted}
               playsInline

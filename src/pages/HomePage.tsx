@@ -25,6 +25,7 @@ import {
   REGULATORY_STANDARDS,
   WHY_CHOOSE_PILLARS,
 } from '../data/brand'
+import { assetUrl } from '../lib/assets'
 
 export function HomePage() {
   const [heroLanded, setHeroLanded] = useState(false)
@@ -69,7 +70,7 @@ export function HomePage() {
             className="pointer-events-none absolute inset-0 will-change-transform"
           >
             <motion.img
-              src="/images/aerial-land-twilight.jpg"
+              src={assetUrl('/images/aerial-land-twilight.jpg')}
               alt="Aerial golden-hour perspective over plotted residential development"
               animate={{ scale: [1, 1.035, 1] }}
               transition={{ duration: 16, repeat: Infinity, ease: 'easeInOut' }}
@@ -90,7 +91,7 @@ export function HomePage() {
             className="pointer-events-none absolute inset-0 will-change-transform"
           >
             <img
-              src="/images/aerial-clouds.jpg"
+              src={assetUrl('/images/aerial-clouds.jpg')}
               alt="High-altitude golden-hour cloud horizon"
               className="h-full w-full object-cover object-center"
             />

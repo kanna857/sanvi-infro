@@ -1,4 +1,5 @@
 import type { MasterplanSummary } from '../types'
+import { assetUrl } from '../../../lib/assets'
 
 export const MASTERPLAN_SUMMARIES: MasterplanSummary[] = [
   {
@@ -15,8 +16,8 @@ export const MASTERPLAN_SUMMARIES: MasterplanSummary[] = [
       { label: 'Plots (55.00%)', value: '21,202.00 Sq. Yds.' },
       { label: 'Roads (35.00%)', value: '13,256.00 Sq. Yds.' },
     ],
-    originalPlanUrl: '/layouts/bypass-kalvakuthi-2d.jpg',
-    originalPlanPreviewUrl: '/layouts/bypass-kalvakuthi-2d.jpg',
+    originalPlanUrl: assetUrl('/layouts/bypass-kalvakuthi-2d.jpg'),
+    originalPlanPreviewUrl: assetUrl('/layouts/bypass-kalvakuthi-2d.jpg'),
   },
   {
     id: 'manneguda',
@@ -32,7 +33,7 @@ export const MASTERPLAN_SUMMARIES: MasterplanSummary[] = [
       { label: 'Total Area', value: '27,054 Sq. Yds.' },
       { label: 'Total Parcels', value: '62 Plots' },
     ],
-    originalPlanUrl: '/layouts/manneguda-2d.pdf',
-    originalPlanPreviewUrl: '/layouts/manneguda-2d.png',
+    originalPlanUrl: assetUrl('/layouts/manneguda-2d.pdf'),
+    originalPlanPreviewUrl: assetUrl('/layouts/manneguda-2d.png'),
   },
 ]
