@@ -1,7 +1,8 @@
 import { MotionConfig } from 'framer-motion'
-import { lazy, Suspense, useEffect } from 'react'
+import { lazy, Suspense, useEffect, useState } from 'react'
 import { BrowserRouter, Route, Routes, useLocation } from 'react-router-dom'
 import { FloatingActions } from './components/common/FloatingActions'
+import { SiteIntroVideo } from './components/common/SiteIntroVideo'
 import { Navbar } from './components/layout/Navbar'
 import { HomePage } from './pages/HomePage'
 
@@ -81,11 +82,28 @@ function AnimatedRoutes() {
   )
 }
 
+function shouldShowIntroInitially(): boolean {
+  if (typeof window === 'undefined') return true
+  if (
+    window.matchMedia &&
+    window.matchMedia('(prefers-reduced-motion: reduce)').matches
+  ) {
+    return false
+  }
+  return true
+}
+
 export function App() {
+  const [showIntro, setShowIntro] = useState(shouldShowIntroInitially)
+
   return (
     <MotionConfig reducedMotion="user">
       <BrowserRouter>
         <ScrollToTop />
+        <SiteIntroVideo
+          visible={showIntro}
+          onComplete={() => setShowIntro(false)}
+        />
         <div className="flex min-h-screen flex-col bg-[#F8F5EF] text-[#151515]">
           <Navbar />
           <main className="flex-1">
